@@ -34,7 +34,7 @@ With ShopStyler you can combine options to create a unique layout.
 ### Styling
 Advanced styling options to customize your pages deeply. Control colors, background, links, buttons, image styles, borders and more.
 
-### Addons (Extras)
+### Addons (free)
 ShopStyler comes with some pro addons. All addons are included and they don't require any license. Just respect the GNU General Public License of attribution.
 Addons included are:
 * Splash modal: a splash screen for new users running in shop mode based once per session (sessionStorage)
